@@ -1,0 +1,76 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+  
+  body {
+    background: linear-gradient(to bottom right, #E0F2FE, #E0E7FF, #FCE7F3);
+    background-attachment: fixed;
+    color: #1F2937;
+    min-height: 100vh;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-primary-600 hover:bg-primary-700 text-white font-medium py-2 px-4 rounded-lg transition-colors duration-200 shadow-sm;
+  }
+  
+  .btn-secondary {
+    @apply bg-gray-200 hover:bg-gray-300 text-gray-800 font-medium py-2 px-4 rounded-lg transition-colors duration-200;
+  }
+  
+  .btn-danger {
+    @apply text-white font-medium py-2 px-4 rounded-lg transition-colors duration-200 shadow-sm;
+    background-color: #DC2626;
+  }
+  
+  .btn-danger:hover {
+    background-color: #B91C1C;
+  }
+  
+  .btn-success {
+    @apply text-white font-medium py-2 px-4 rounded-lg transition-colors duration-200 shadow-sm;
+    background-color: #22C55E;
+  }
+  
+  .btn-success:hover {
+    background-color: #16A34A;
+  }
+  
+  .input-field {
+    @apply w-full px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-transparent bg-white;
+    color: #1F2937;
+  }
+  
+  .card {
+    @apply bg-white rounded-lg shadow-lg p-6;
+    border: 1px solid rgba(255, 255, 255, 0.8);
+  }
+  
+  .card-header {
+    @apply border-b border-gray-200 pb-4 mb-4;
+  }
+  
+  .animate-fadeIn {
+    animation: fadeIn 0.3s ease-in-out;
+  }
+  
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: scale(0.95);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+}
+
+
+

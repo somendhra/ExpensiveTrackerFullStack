@@ -1,0 +1,51 @@
+# IDE & Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.iml
+.DS_Store
+
+# Backend - Maven
+backend/target/
+backend/.classpath
+backend/.project
+backend/.settings/
+backend/bin/
+
+# Frontend - Node
+Frontend/node_modules/
+Frontend/dist/
+Frontend/.vite/
+Frontend/yarn-error.log
+Frontend/npm-debug.log*
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Logs
+logs/
+*.log
+
+# Database
+*.db
+*.sqlite
+*.mysql
+
+# Compiled files
+*.class
+*.jar
+*.war
+*.zip
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Temp files
+*.tmp
+*.bak
+*.swp
